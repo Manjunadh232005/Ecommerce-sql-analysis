@@ -1,4 +1,3 @@
-# Ecommerce-sql-analysis
 # E-commerce Sales and Customer Analysis (MySQL)
 
 ## Objective
