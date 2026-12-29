@@ -30,12 +30,16 @@ Joins, CTEs, window functions (LAG, RANK), CASE, date functions, indexing.
 ## Results
 ### Monthly revenue
 <img width="1128" height="590" alt="01_Monthly_Revenue" src="https://github.com/user-attachments/assets/efc5564a-65a5-4b65-9159-c1cb1a95242d" />
+
 ### Revenue Growth
 <img width="1077" height="587" alt="02_Revenue_Growth" src="https://github.com/user-attachments/assets/9f5b655e-8a1d-4e41-b76f-597d64212757" />
+
 ### SP Top Categories
 <img width="1033" height="571" alt="03_SP_Top_Categories" src="https://github.com/user-attachments/assets/3df93fbf-be9d-42ec-bb8f-1358111fdf69" />
+
 ### Repeat Customers
 <img width="968" height="542" alt="04_Repeat_Customers" src="https://github.com/user-attachments/assets/95c1551f-0880-44e2-952d-a269d1450464" />
+
 ### Late Delivery
 <img width="1083" height="572" alt="05_Late_Delivery" src="https://github.com/user-attachments/assets/37a610d3-887a-45cd-9f93-5b1ec545b8c4" />
 
