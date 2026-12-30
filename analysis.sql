@@ -68,7 +68,8 @@ ranked AS (
 SELECT * FROM ranked
 WHERE category_rank <= 3
 ORDER BY state, category_rank;
-
+-- 10b. Top 3 categories in São Paulo (SP)
+-- Finding: bed_bath_table, health_beauty and watches_gifts lead in SP.
 SELECT c.customer_state AS state,
        COALESCE(t.product_category_name_english, 'unknown') AS category,
        ROUND(SUM(i.price), 2) AS revenue
