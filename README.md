@@ -15,9 +15,10 @@ Joins, CTEs, window functions (LAG, RANK), CASE, date functions, indexing.
 - Top categories in São Paulo: bed_bath_table, health_beauty, watches_gifts.
 - Only 3% of customers (2,801 of 93,358) ordered more than once.
 - Late deliveries averaged 2.27 stars vs 4.29 for on-time deliveries.
+- Revenue means item prices on delivered orders, excluding shipping.
 
 ## Recommendations
-- Plan stock and delivery capacity ahead of November.
+- Check whether the November peak repeats before planning stock around it.
 - Prioritize the top categories in São Paulo promotions.
 - Test follow-up offers to encourage a second purchase.
 - Track late deliveries and warn customers early about delays.
@@ -42,4 +43,3 @@ Joins, CTEs, window functions (LAG, RANK), CASE, date functions, indexing.
 
 ### Late Delivery
 <img width="1083" height="572" alt="05_Late_Delivery" src="https://github.com/user-attachments/assets/37a610d3-887a-45cd-9f93-5b1ec545b8c4" />
-
