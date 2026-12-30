@@ -35,7 +35,7 @@ Joins, CTEs, window functions (LAG, RANK), CASE, date functions, indexing.
 <img width="1077" height="587" alt="02_Revenue_Growth" src="https://github.com/user-attachments/assets/9f5b655e-8a1d-4e41-b76f-597d64212757" />
 
 ### SP Top Categories
-<img width="1033" height="571" alt="03_SP_Top_Categories" src="https://github.com/user-attachments/assets/3df93fbf-be9d-42ec-bb8f-1358111fdf69" />
+<img width="1031" height="508" alt="03_SP_Top_Categories" src="https://github.com/user-attachments/assets/48afa2d8-218d-4938-a239-61cd31fcf2e9" />
 
 ### Repeat Customers
 <img width="968" height="542" alt="04_Repeat_Customers" src="https://github.com/user-attachments/assets/95c1551f-0880-44e2-952d-a269d1450464" />
